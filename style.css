@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Rajdhani:wght@400;500;600&display=swap');
+
+body{background:#0a0a0f; color:#f0f0f5; font-family:'Rajdhani',monospace;}
+
+.pitwall-header{
+    background: linear-gradient(90deg, #0a0a0f 0%, #1a0005 50%, #0a0a0f 100%);
+    border-bottom: 2px solid #e10600;
+    padding: 12px 24px;
+}
+
+.logo{font-family:'Orbitron',monospace; font-size:22px; font-weight:800;
+        color:#e10600; letter-spacing:4px;}
+
+.sub{font-family:'Rajdhani',monospace; font-size:12px; color:#6e6e88;
+        letter-spacing:3px; text-transform:uppercase;}
+
+.panel{
+    background:#12121a; border:1px solid #1e1e2e;
+    border-radius:4px; padding:16px; margin-bottom:12px;
+}
+.panel-title{
+    font-family:'Orbitron',monospace; font-size:10px; font-weight:600;
+    color:#e10600; letter-spacing:3px; text-transform:uppercase;
+    border-bottom:1px solid #1e1e2e; padding-bottom:8px; margin-bottom:12px;
+}
+
+.stat-box{
+    background:#1a1a2e; border:1px solid #1e1e2e;
+    border-radius:3px; padding:10px 14px; text-align:center;
+}
+
+.stat-val{font-family:'Orbitron',monospace; font-size:20px; font-weight:600;
+            color:#00d2ff;}
+
+.stat-lbl{font-size:10px; color:#6e6e88; letter-spacing:2px;
+            text-transform:uppercase;}
+
+.status-ok{color:#39ff14; font-size:11px;}
+
+.status-err{color:#e10600; font-size:11px;}
+
+/* Dropdown dark theme */
+.Select-control { background:#1a1a2e !important; border-color:#1e1e2e !important; color:#f0f0f5 !important; }
+.Select-menu-outer { background:#1a1a2e !important; border-color:#1e1e2e !important; }
+.Select-option { background:#1a1a2e !important; color:#f0f0f5 !important; }
+.Select-option.is-focused { background:#1e1e2e !important; }
+.Select-value-label { color:#f0f0f5 !important; }
+.Select-placeholder { color:#6e6e88 !important; }
