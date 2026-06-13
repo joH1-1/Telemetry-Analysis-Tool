@@ -11,6 +11,7 @@ A dark-themed, real-time F1 telemetry analysis dashboard built with **FastF1**, 
 | **STINT MAP** | Gantt-style strategy chart — which tyre on which laps for every driver |
 
 ## Requirements
+```
 python >= 3.9
 fastf1
 dash
@@ -18,6 +19,7 @@ dash-bootstrap-components
 plotly
 pandas
 numpy
+```
 
 Install everything at once:
 
